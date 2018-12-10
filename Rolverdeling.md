@@ -1,4 +1,4 @@
-In het groepje schoaken is dit de rolverdeling:
+**In het groepje schoaken is dit de rolverdeling:**
 
 Niek:
 - Project owner
