@@ -1,19 +1,19 @@
 # In het groepje schoaken is dit de rolverdeling: #
 
-Niek:
+**Niek:**
 - Project owner
 
-Nico:
+**Nico:**
 - Front-end designer
 
-Sil:
+**Sil:**
 - Back-end designer
 
-Jan:
+**Jan:**
 - Architect
 
-Jeroen:
+**Jeroen:**
 - Loodgieter
 
-Stijn:
+**Stijn:**
 - Documentatie
