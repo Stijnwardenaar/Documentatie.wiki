@@ -1,25 +1,25 @@
-Project Owner (Niek):
+**Project Owner** (Niek):
 
 
 
 
-Front-end (Nico):
+**Front-end** (Nico):
 
 
 
 
-Back-end (Sil):
+**Back-end** (Sil):
 
 
 
 
-Architect (Jan):
+**Architect** (Jan):
 
 
 
 
-Loodgieter (Jeroen):
+**Loodgieter** (Jeroen):
 
 
 
-Documentatie (Stijn):
+**Documentatie** (Stijn):
