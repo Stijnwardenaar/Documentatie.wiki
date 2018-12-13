@@ -1,4 +1,6 @@
-Hier leggen wij de regels per schaakstuk uit.
+In dit schema leggen wij de regels per schaakstuk uit.
 
-Pion:
--
+
+
+
+
