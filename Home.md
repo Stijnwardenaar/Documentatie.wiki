@@ -8,4 +8,4 @@ Dit project is gemaakt door:
 - Jan Hoeksema
 - Stijn Wardenaar
 
-[test](https://github.com/Stijnwardenaar/Documentatie/wiki/_Sidebar/)
+[test](https://github.com/Stijnwardenaar/Documentatie/wiki/rolverdeling)
