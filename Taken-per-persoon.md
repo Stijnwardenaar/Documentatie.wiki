@@ -17,11 +17,14 @@ De Back-end developer is verantwoordelijk voor de code achter ons spel. Hij zorg
 
 **Architect** (Jan):
 
+De architect is verantwoordelijk voor de logica in het spel. Hij heeft het overzicht over de regels die belangrijk zijn in het spel. Ook is het belangrijk dat dit in ons spel duidelijk naar voren komt. Verder is de architect bezig met de structuur van het spel. Hij moet daardoor ook zorgen dat het spelen van het spel zo min mogelijk afwijkt van het originele spel.
 
 
 
 **Loodgieter** (Jeroen):
 
-
+De loodgieter is een rol die wij zelf hebben verzonnen. Omdat er maar 5 rollen zijn en wij met 6 mensen zijn hebben wij zelf de loodgieter bedacht. De loodgieter is een mannetje van alles. Hij helpt iedereen waar nodig. Wij hebben deze taak daarom ook gegeven die van alles wat weet. De loodgieter dicht alle lekken in onze code.
 
 **Documentatie** (Stijn):
+
+Bij de documentatie is het belangrijk dat alle aspecten van ons project overzichtelijk en dus duidelijk te zien zijn. De taken van de teamleden moeten duidelijk zijn. Ook moet te zien zijn hoe wij tot ons eindproduct zijn gekomen en wat voor kijk wij hebben op ons spel. De documentatie moet dus zorgen voor een duidelijke samenvatting van ons spel.
